@@ -1,0 +1,21 @@
+h2{
+    background-color: black;
+    color: goldenrod;
+    width: fit-content;
+}
+P{
+    font-size: 20px;
+     background-color: black;
+    color: white;
+    width: 500px;
+}
+.kv{
+    width: 300px;
+    
+}
+.btn button{
+    width: 400px;
+    height: 40px;
+    color: cornsilk;
+    background-color: cadetblue;
+}
